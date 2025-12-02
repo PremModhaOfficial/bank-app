@@ -1,0 +1,2 @@
+// Package stores
+package stores

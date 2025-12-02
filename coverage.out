@@ -1,0 +1,19 @@
+mode: set
+bank-app/models/account.go:16.60,17.14 1 1
+bank-app/models/account.go:17.14,19.3 1 1
+bank-app/models/account.go:20.2,25.9 1 1
+bank-app/models/account.go:28.53,34.2 4 1
+bank-app/models/account.go:36.67,39.24 3 1
+bank-app/models/account.go:39.24,41.3 1 1
+bank-app/models/account.go:43.2,45.24 2 1
+bank-app/models/account.go:48.61,52.8 2 1
+bank-app/models/account.go:52.8,55.3 2 1
+bank-app/models/account.go:57.2,57.14 1 1
+bank-app/models/common.go:7.20,12.2 3 1
+bank-app/models/user.go:13.58,21.2 1 1
+bank-app/models/user.go:23.70,24.14 1 1
+bank-app/models/user.go:24.14,26.3 1 1
+bank-app/models/user.go:28.2,31.21 3 1
+bank-app/models/user.go:39.50,43.31 3 1
+bank-app/models/user.go:43.31,49.3 2 1
+bank-app/models/user.go:51.2,51.20 1 1
